@@ -15,6 +15,9 @@ ENV/
 *.env
 *.venv
 
+# File di comandi locali (non da tracciare)
+commands.md
+
 # Model files and datasets (large binaries)
 *.pkl
 *.joblib
@@ -24,6 +27,7 @@ ENV/
 *.csv
 *.xlsx
 *.ods
+
 
 # Jupyter / notebooks checkpoints
 .ipynb_checkpoints/
