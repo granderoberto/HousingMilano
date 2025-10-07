@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Milano Real Estate – Stima Prezzo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Stima Prezzo Immobiliare – Milano</h1>
+      <p class="sub">Scrivi una frase in italiano e ti estraggo le feature. Niente valori di default: se manca qualcosa te lo chiedo.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <label for="query">Descrizione in linguaggio naturale</label>
+        <textarea id="query" placeholder="Es. “cerco un bilocale di 60 mq in zona Navigli con balcone al secondo piano con ascensore”"></textarea>
+        <div class="actions">
+          <button id="btn-parse">Estrai feature</button>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card" id="features-card">
+          <h2>Feature estratte</h2>
+          <div id="features"></div>
+        </div>
+        <div class="card" id="missing-card">
+          <h2>Dati mancanti</h2>
+          <div id="missing"></div>
+          <form id="missing-form"></form>
+        </div>
+        <div class="card" id="prediction-card">
+          <h2>Stima Prezzo</h2>
+          <div id="price" class="price">—</div>
+          <div id="explanations" class="explanations"></div>
+          <button id="btn-predict" disabled>Stima Prezzo</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>API: <code>http://127.0.0.1:8000</code> • <a href="http://127.0.0.1:8000/docs" target="_blank">/docs</a></span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

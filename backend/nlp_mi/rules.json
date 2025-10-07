@@ -1,0 +1,40 @@
+{
+  "zones": [
+    "Brera",
+    "Navigli",
+    "Porta Romana",
+    "Isola",
+    "Porta Venezia",
+    "Città Studi",
+    "Lambrate",
+    "Bicocca",
+    "Sempione",
+    "CityLife",
+    "Duomo",
+    "Garibaldi",
+    "Magenta",
+    "Loreto",
+    "Niguarda",
+    "San Siro",
+    "Fiera",
+    "Tre Torri",
+    "Porta Genova",
+    "Ticinese",
+    "NoLo",
+    "Buenos Aires"
+  ],
+  "zone_synonyms": {
+    "city life": "CityLife",
+    "corso buenos aires": "Buenos Aires",
+    "no lo": "NoLo",
+    "citta studi": "Città Studi"
+  },
+  "state_aliases": {
+    "nuovo": "nuovo",
+    "ristrutturato": "ristrutturato",
+    "ottimo": "ottimo",
+    "buono": "buono",
+    "abitabile": "abitabile",
+    "da ristrutturare": "da ristrutturare"
+  }
+}
